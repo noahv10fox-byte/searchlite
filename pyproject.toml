@@ -11,6 +11,10 @@ requires-python = ">=3.9"
 license = "MIT"
 authors = [{ name = "Ciberespai Team", email = "noahv10fox@gmail.com" }]
 keywords = ["search", "bm25", "inverted-index", "tokenization", "information-retrieval"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Indexing",
+]
 
 [project.scripts]
 searchlite = "searchlite.cli:main"
