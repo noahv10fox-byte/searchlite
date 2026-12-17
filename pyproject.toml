@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "searchlite"
+version = "0.1.0"
+description = "A small search engine with tokenization, inverted index, postings, and BM25 ranking."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Ciberespai Team", email = "noahv10fox@gmail.com" }]
+keywords = ["search", "bm25", "inverted-index", "tokenization", "information-retrieval"]
+
+[project.scripts]
+searchlite = "searchlite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
